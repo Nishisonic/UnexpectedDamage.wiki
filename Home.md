@@ -1,34 +1,34 @@
-### 1.導入
+# 異常ダメージ検知
 
-まず、relesesのタブをクリックして、そこからAbnormalDamage.zipをダウンロードします。(解凍も行って下さい)
+[![Release](https://img.shields.io/badge/gem-v0.1.7-brightgreen.svg)](https://github.com/Nishisonic/QuestStateEx/releases/latest)
+[![License](https://img.shields.io/npm/l/express.svg)](https://docs.google.com/spreadsheets/d/1gSYgCPTMV7_bDerWTs_KCgVnhdaJQnFVFXcw5cFCqos/edit#gid=761755938)
 
-そして解凍したフォルダ内にあるdrop_AbnormalDamage.jsを拡張版のフォルダ内にあるscriptフォルダ内にコピーします。
+## 紹介
 
-<img src="http://i.imgur.com/1KDsAAi.png" width="400px">
+異常ダメージ検知は[航海日誌拡張版](http://nekopanda.blog.jp/)または[【赤版】航海日誌拡張版](https://github.com/noratako5/logbook)と組み合わせて使うスクリプトです。
 
-その後、拡張版を起動します。
+このどちらかのソフトウェアを導入していない場合、使用することは出来ませんのでご注意下さい。
 
-### 2.オプション機能
+(以下、航海日誌拡張版及び【赤版】航海日誌拡張版を拡張版と呼びます)
 
-* 最初起動した際のドロップ報告書のイメージ
+## このスクリプトの機能
 
-<img src="http://i.imgur.com/sSanGbH.png" width="400px">
+拡張版にあるドロップ報告書に新たな列を追加し、異常ダメージが発生しているかどうかを調べ、結果を表示します。
 
+砲撃戦、雷撃戦、夜戦に対応しています。※対潜攻撃には対応していません。
 
-最初起動してドロップ報告書を開いた際、動作イメージとは違って「？」の表示が出ていますが、これは初期設定によるものです。
-### 1.導入
+* 動作イメージ
 
-ここからオプションを弄っていくことにより、動作イメージ通りの出力をさせることが出来ます。
+<img src="http://i.imgur.com/JT40lxy.png" width="600px">
 
-#### オプションの場所について
+## 使い方
 
-オプションはダウンロードしてきたdrop_AbnormalDamage.jsを弄る**のではなく**、scriptフォルダ内に自動生成されたsetting_AbnormalDamage.jsonを弄くります。
+Wikiページの[Manual](https://github.com/Nishisonic/AbnormalDamage/wiki/Manual)を参照して下さい。
 
+## ライセンス
 
-* setting_AbnormalDamage.jsonの中身
+* [The MIT License (MIT)](https://docs.google.com/spreadsheets/d/1gSYgCPTMV7_bDerWTs_KCgVnhdaJQnFVFXcw5cFCqos/edit#gid=761755938)
 
-<img src="http://i.imgur.com/bk77RUK.png" width="600px">
+## 連絡先
 
-色々と文字が並んでいますが、配列の中身を変えたり、falseをtrueに変えたりすることで様々な指定ができます。
-
-
+* 開発:[Nishisonic](https://twitter.com/Nishisonic)
