@@ -1,8 +1,5 @@
 # 異常ダメージ検知
 
-[![Release](https://img.shields.io/badge/gem-v0.1.7-brightgreen.svg)](https://github.com/Nishisonic/QuestStateEx/releases/latest)
-[![License](https://img.shields.io/npm/l/express.svg)](https://docs.google.com/spreadsheets/d/1gSYgCPTMV7_bDerWTs_KCgVnhdaJQnFVFXcw5cFCqos/edit#gid=761755938)
-
 ## 紹介
 
 異常ダメージ検知は[航海日誌拡張版](http://nekopanda.blog.jp/)または[【赤版】航海日誌拡張版](https://github.com/noratako5/logbook)と組み合わせて使うスクリプトです。
