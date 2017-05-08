@@ -24,7 +24,7 @@ Wikiページの[Manual](https://github.com/Nishisonic/AbnormalDamage/wiki/Manua
 
 ## ライセンス
 
-* [The MIT License (MIT)](https://docs.google.com/spreadsheets/d/1gSYgCPTMV7_bDerWTs_KCgVnhdaJQnFVFXcw5cFCqos/edit#gid=761755938)
+* [The MIT License (MIT)](https://github.com/Nishisonic/AbnormalDamage/blob/master/LICENSE)
 
 ## 連絡先
 
